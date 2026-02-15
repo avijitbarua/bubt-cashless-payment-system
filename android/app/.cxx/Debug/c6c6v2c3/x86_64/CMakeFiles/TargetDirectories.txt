@@ -1,0 +1,2 @@
+C:/Users/UseR/StudioProjects/cashless/android/app/.cxx/Debug/c6c6v2c3/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/UseR/StudioProjects/cashless/android/app/.cxx/Debug/c6c6v2c3/x86_64/CMakeFiles/rebuild_cache.dir

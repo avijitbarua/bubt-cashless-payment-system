@@ -1,0 +1,2 @@
+C:/Users/UseR/StudioProjects/cashless/android/app/.cxx/RelWithDebInfo/2q2p2l35/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/UseR/StudioProjects/cashless/android/app/.cxx/RelWithDebInfo/2q2p2l35/arm64-v8a/CMakeFiles/rebuild_cache.dir
